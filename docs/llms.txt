@@ -1,6 +1,6 @@
 # Pendel
 
-> Pendel is a calm log for GLP-1 medicines on iPhone: the person's own schedule, doses, injection sites, weight and side effects. No account, no server, no analytics. The log stays on the iPhone. It is a log for the person's own records, not a medical device, and it gives no medical or dosing advice. Coming to the App Store in January 2027.
+> Pendel is a calm log for GLP-1 medicines on iPhone: the person's own schedule, doses, injection sites, weight and side effects. No account, no server, no cloud sync, no analytics. The log is stored in the app and moves with the person's own iPhone backup. It is a log for the person's own records, not a medical device, and it gives no medical or dosing advice. Coming to the App Store in January 2027.
 
 ## Facts
 
@@ -8,7 +8,7 @@
 - Languages: English, German and Swedish, among others.
 - What it logs: doses for weekly pens, daily pens and daily tablets, on the day and time the person's prescriber set; skipped doses; the wait after a tablet as the leaflet describes it; injection sites on a body map; weight; side effects; notes.
 - What it does not do: no dose calculator, no suggested amounts, no titration advice, no medical advice. Medicine brand names appear only inside the app's medicine picker.
-- Privacy: no account, no Pendel server, no analytics or advertising SDKs. App Store privacy label: Data Not Collected. Apple Health (weight read and write, protein and water write) only when the person turns it on. Exports (CSV, a PDF summary for the doctor, a share card) only when the person makes them.
+- Privacy: no account, no Pendel server, no cloud sync, no analytics or advertising SDKs. The log is stored in the app on the device and is included in the person's own iPhone backup, so it comes back on a new iPhone. App Store privacy label: Data Not Collected. Apple Health (weight read and write, protein and water write) only when the person turns it on. Exports (CSV, a PDF summary for the doctor, a share card) only when the person makes them.
 - Free for good: logging, reminders, injection sites, full history, weight entry, import from a CSV file and CSV export. The log is never locked; nothing free today moves into Plus later.
 - Plus (optional): Lock Screen and Home Screen widgets, a PDF summary for the doctor, trends with weight beside logged doses, Apple Health, protein and water. EUR 29.99 a year with a 7-day free trial, EUR 4.99 a month, or EUR 59.99 once. The App Store shows local prices. The starting price stays for as long as the subscription is kept.
 - Maker: Erik Nielsen, an independent developer in Stockholm, Sweden. Pendel is not connected to any medicine maker.
