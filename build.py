@@ -165,6 +165,8 @@ p{margin:0 0 1em}
 .status b{font-weight:600;font-stretch:125%}
 .status span{font-size:.875rem;color:var(--ink2)}
 section{padding:48px 0;border-top:1px solid var(--rule)}
+.shot{margin:8px auto 28px;max-width:min(88vw,402px);border-radius:28px;overflow:hidden;border:1px solid var(--rule);box-shadow:0 18px 50px -24px rgba(0,0,0,.35)}
+.shot img{display:block;width:100%;height:auto}
 .dial{display:block;width:min(86vw,360px);height:auto;margin:8px auto 24px}
 .dial .day{font-size:15px;fill:var(--ink2)}
 .dial .day.today{fill:var(--ink);font-weight:600}
@@ -297,7 +299,7 @@ def home(lang):
 <p class="status"><b>{e(c['status'])}</b><span>{e(c['status_sub'])}</span></p>
 </div>
 <section aria-labelledby="dial-h">
-{dial_svg(h)}
+<figure class="shot"><img src="{href('today-week.webp')}" width="804" height="947" alt="{e(h['dial_alt'])}" loading="lazy" decoding="async"></figure>
 <h2 id="dial-h">{e(h['dial_h'])}</h2>
 <p class="muted">{e(h['dial_p'])}</p>
 </section>

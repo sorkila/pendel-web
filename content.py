@@ -34,7 +34,7 @@ T["en"] = {
         "dial_num": "3",
         "dial_word": "days to Thursday",
         "dial_days": ["T", "F", "S", "S", "M", "T", "W"],
-        "dial_alt": "The Week Dial: three days to your planned day, Thursday.",
+        "dial_alt": "Pendel's Today screen on iPhone: the week dial shows four days to the planned day, Thursday, above the Log dose button.",
         "values_h": "What Pendel stands for",
         "values": [
             ("Calm log", "Made to be opened, read at a glance and closed again. No streaks, no badges, no alarm words. Reminders say “It’s your planned day” without naming your medicine."),
@@ -149,7 +149,7 @@ T["de"] = {
         "dial_num": "3",
         "dial_word": "Tage bis Donnerstag",
         "dial_days": ["D", "F", "S", "S", "M", "D", "M"],
-        "dial_alt": "Die Wochenscheibe: noch drei Tage bis zu deinem geplanten Tag, Donnerstag.",
+        "dial_alt": "Der Heute-Bildschirm von Pendel auf dem iPhone: Die Wochenscheibe zeigt noch vier Tage bis zum geplanten Tag, Donnerstag, darunter die Taste zum Eintragen.",
         "values_h": "Wofür Pendel steht",
         "values": [
             ("Ruhiges Protokoll", "Zum Öffnen, Draufschauen und wieder Schließen gemacht. Keine Serien, keine Abzeichen, keine Alarmwörter. Erinnerungen sagen „Heute ist dein geplanter Tag“, ohne dein Medikament zu nennen."),
@@ -264,7 +264,7 @@ T["sv"] = {
         "dial_num": "3",
         "dial_word": "dagar till torsdag",
         "dial_days": ["T", "F", "L", "S", "M", "T", "O"],
-        "dial_alt": "Veckoskivan: tre dagar kvar till din planerade dag, torsdag.",
+        "dial_alt": "Pendels Idag-skärm på iPhone: veckoskivan visar fyra dagar kvar till den planerade dagen, torsdag, ovanför knappen för att logga en dos.",
         "values_h": "Det här står Pendel för",
         "values": [
             ("Lugn logg", "Gjord för att öppnas, läsas av med en blick och stängas igen. Inga streaks, inga märken, inga larmord. Påminnelserna säger ”I dag är din planerade dag” utan att nämna ditt läkemedel."),
