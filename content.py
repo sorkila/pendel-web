@@ -39,8 +39,8 @@ T["en"] = {
         "values": [
             ("Calm log", "Made to be opened, read at a glance and closed again. No streaks, no badges, no alarm words. Reminders say “It’s your planned day” without naming your medicine."),
             ("No account", "No sign-up, no email, no password. Open the app and start."),
-            ("No account, no cloud sync", "There is no Pendel server and no cloud sync. Your log is stored in the app on your device and is included in your own iPhone backup, so it comes back on a new iPhone. Apple Health and exports happen only when you choose them."),
-            ("Fair price", "Logging is free. Plus is €29.99 a year with 7 days free, €4.99 a month, or €59.99 once. The price you start at is yours for as long as you keep it."),
+            ("No cloud sync", "There is no Pendel server and no cloud sync. Your log is stored in the app on your device and is included in your own iPhone backup, so it comes back on a new iPhone. Apple Health and exports happen only when you choose them."),
+            ("Fair price", "Logging is free. Plus is €29.99 a year with 7 days free, €4.99 a month, or €59.99 once. We never raise the price you start at."),
             ("Never locked", "Logging, reminders, injection sites, history, import and export stay free for good. Nothing free today moves into Plus later. If Plus ends, nothing is deleted and nothing is hidden."),
         ],
         "price_note": "Prices shown in euro. The App Store shows the price for your country.",
@@ -154,8 +154,8 @@ T["de"] = {
         "values": [
             ("Ruhiges Protokoll", "Zum Öffnen, Draufschauen und wieder Schließen gemacht. Keine Serien, keine Abzeichen, keine Alarmwörter. Erinnerungen sagen „Heute ist dein geplanter Tag“, ohne dein Medikament zu nennen."),
             ("Kein Konto", "Keine Registrierung, keine E-Mail, kein Passwort. App öffnen und loslegen."),
-            ("Kein Konto, keine Cloud-Synchronisierung", "Es gibt keinen Pendel-Server und keine Cloud-Synchronisierung. Dein Protokoll wird in der App auf deinem Gerät gespeichert und ist in deinem eigenen iPhone-Backup enthalten, so kommt es auf einem neuen iPhone zurück. Apple Health und Exporte gibt es nur, wenn du sie wählst."),
-            ("Fairer Preis", "Eintragen ist kostenlos. Plus kostet 29,99 € im Jahr mit 7 Tagen gratis, 4,99 € im Monat oder einmalig 59,99 €. Der Preis, mit dem du startest, bleibt deiner, solange du dabei bleibst."),
+            ("Keine Cloud-Synchronisierung", "Es gibt keinen Pendel-Server und keine Cloud-Synchronisierung. Dein Protokoll wird in der App auf deinem Gerät gespeichert und ist in deinem eigenen iPhone-Backup enthalten, so kommt es auf einem neuen iPhone zurück. Apple Health und Exporte gibt es nur, wenn du sie wählst."),
+            ("Fairer Preis", "Eintragen ist kostenlos. Plus kostet 29,99 € im Jahr mit 7 Tagen gratis, 4,99 € im Monat oder einmalig 59,99 €. Wir erhöhen nie den Preis, mit dem du startest."),
             ("Nie gesperrt", "Eintragen, Erinnerungen, Einstichstellen, Verlauf, Import und Export bleiben dauerhaft kostenlos. Was heute kostenlos ist, wandert nicht später in Plus. Endet Plus, wird nichts gelöscht und nichts ausgeblendet."),
         ],
         "price_note": "Preise in Euro. Der App Store zeigt den Preis für dein Land.",
@@ -269,8 +269,8 @@ T["sv"] = {
         "values": [
             ("Lugn logg", "Gjord för att öppnas, läsas av med en blick och stängas igen. Inga streaks, inga märken, inga larmord. Påminnelserna säger ”I dag är din planerade dag” utan att nämna ditt läkemedel."),
             ("Inget konto", "Ingen registrering, ingen e-post, inget lösenord. Öppna appen och sätt igång."),
-            ("Inget konto, ingen molnsynk", "Det finns ingen Pendel-server och ingen molnsynk. Din logg sparas i appen på din enhet och ingår i din egen iPhone-säkerhetskopia, så den kommer tillbaka på en ny iPhone. Apple Hälsa och export sker bara när du väljer det."),
-            ("Rimligt pris", "Att logga är gratis. Plus kostar 29,99 € per år med 7 dagar gratis, 4,99 € per månad eller 59,99 € en gång. Priset du börjar med är ditt så länge du behåller det."),
+            ("Ingen molnsynk", "Det finns ingen Pendel-server och ingen molnsynk. Din logg sparas i appen på din enhet och ingår i din egen iPhone-säkerhetskopia, så den kommer tillbaka på en ny iPhone. Apple Hälsa och export sker bara när du väljer det."),
+            ("Rimligt pris", "Att logga är gratis. Plus kostar 29,99 € per år med 7 dagar gratis, 4,99 € per månad eller 59,99 € en gång. Vi höjer aldrig priset du börjar med."),
             ("Låses aldrig", "Loggning, påminnelser, injektionsställen, historik, import och export förblir gratis för alltid. Det som är gratis i dag flyttas inte till Plus senare. Om du avslutar Plus raderas ingenting och ingenting döljs."),
         ],
         "price_note": "Priserna visas i euro. App Store visar priset i ditt land.",
