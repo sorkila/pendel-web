@@ -72,7 +72,7 @@ T["en"] = {
         "web_h": "On this website",
         "web": [
             ("No cookies, no analytics", "This site sets no cookies, has no analytics and loads no scripts, fonts or images from anyone else."),
-            ("Hosting", "The site is hosted on GitHub Pages. To deliver the pages and keep them secure, GitHub processes technical data such as your IP address. We have no access to it."),
+            ("Hosting", "The site is hosted by Inleed, a web host in Sweden. To deliver the pages and keep them secure, the host processes technical data such as your IP address in its server logs. We do not use them to track visitors."),
         ],
         "github": "GitHub’s privacy statement",
         "contact_h": "Questions",
@@ -187,7 +187,7 @@ T["de"] = {
         "web_h": "Auf dieser Website",
         "web": [
             ("Keine Cookies, keine Nutzungsanalyse", "Diese Website setzt keine Cookies, hat keine Nutzungsanalyse und lädt keine Skripte, Schriften oder Bilder von Dritten."),
-            ("Hosting", "Die Website wird über GitHub Pages bereitgestellt. Um die Seiten auszuliefern und abzusichern, verarbeitet GitHub technische Daten wie deine IP-Adresse. Wir haben darauf keinen Zugriff."),
+            ("Hosting", "Die Website wird von Inleed gehostet, einem Webhoster in Schweden. Um die Seiten auszuliefern und abzusichern, verarbeitet der Hoster technische Daten wie deine IP-Adresse in seinen Server-Logs. Wir nutzen sie nicht, um Besucher zu verfolgen."),
         ],
         "github": "Datenschutzerklärung von GitHub",
         "contact_h": "Fragen",
@@ -302,7 +302,7 @@ T["sv"] = {
         "web_h": "På den här webbplatsen",
         "web": [
             ("Inga kakor, inga analysverktyg", "Webbplatsen sätter inga kakor, har inga analysverktyg och hämtar inga skript, typsnitt eller bilder från tredje part."),
-            ("Hosting", "Webbplatsen hostas på GitHub Pages. För att leverera sidorna och hålla dem säkra behandlar GitHub tekniska uppgifter som din IP-adress. Vi har ingen tillgång till dem."),
+            ("Hosting", "Webbplatsen hostas av Inleed, ett webbhotell i Sverige. För att leverera sidorna och hålla dem säkra behandlar webbhotellet tekniska uppgifter som din IP-adress i sina serverloggar. Vi använder dem inte för att spåra besökare."),
         ],
         "github": "GitHubs integritetspolicy",
         "contact_h": "Frågor",

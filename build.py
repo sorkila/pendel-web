@@ -5,22 +5,27 @@ The domain is one setting in site.json:
   base_url       the public root, e.g. https://sorkila.github.io/pendel-web
   custom_domain  empty for now; when set (e.g. pendel.example), base_url
                  becomes https://<custom_domain> and docs/CNAME is written.
-Run: python3 build.py
+Run: python3 build.py            builds docs/ (GitHub Pages): every page redirects to sorkila.com/pendel/
+     python3 build.py sorkila    builds ../sorkila-ops/pendel/ (the real site, served at https://sorkila.com/pendel/)
 """
 import html
 import json
 import math
+import re
 import shutil
+import sys
 from pathlib import Path
 from urllib.parse import urlparse
 
 from content import T, EMAIL, UPDATED
 
 ROOT = Path(__file__).parent
-OUT = ROOT / "docs"
+SORKILA = "sorkila" in sys.argv[1:]      # the sorkila.com/pendel/ build: English at the folder root
+SORKILA_BASE = "https://sorkila.com/pendel"
+OUT = (ROOT.parent / "sorkila-ops" / "pendel") if SORKILA else ROOT / "docs"
 CFG = json.loads((ROOT / "site.json").read_text())
-DOMAIN = CFG.get("custom_domain", "").strip()
-BASE = (f"https://{DOMAIN}" if DOMAIN else CFG["base_url"]).rstrip("/")
+DOMAIN = "" if SORKILA else CFG.get("custom_domain", "").strip()
+BASE = SORKILA_BASE if SORKILA else (f"https://{DOMAIN}" if DOMAIN else CFG["base_url"]).rstrip("/")
 PREFIX = urlparse(BASE).path.rstrip("/") + "/"   # "/pendel-web/" now, "/" on a custom domain
 LANGS = ["en", "de", "sv"]
 APP_ID = "6846646392"  # App Store link goes live at launch, see README
@@ -37,6 +42,11 @@ def href(path):  # site-relative link that works under any prefix
 
 
 def page_path(lang, key):
+    if SORKILA:  # /pendel/ is English; German and Swedish sit under /pendel/de/ and /pendel/sv/
+        pre = "" if lang == "en" else f"{lang}/"
+        if key == "home":
+            return pre
+        return pre + (T[lang]["intent"]["slug"] if key == "intent" else key) + "/"
     if key == "home":
         return f"{lang}/"
     if key == "intent":
@@ -310,7 +320,7 @@ def facts(items):
 
 def privacy(lang):
     c, p = T[lang], T[lang]["privacy"]
-    web = facts(p["web"]).replace(e(p["web"][1][1]), e(p["web"][1][1]) + f' <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">{e(p["github"])}</a>.')
+    web = facts(p["web"])
     body = f"""<h1>{e(p['h1'])}</h1>
 <p class="lead">{e(p['lead'])}</p>
 <p class="muted">{e(c['updated'])}: {e(UPDATED[lang])}</p>
@@ -417,6 +427,36 @@ def sitemap(paths):
             'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(rows) + "\n</urlset>\n")
 
 
+def redirect_all():
+    """GitHub Pages copy: every page points to its sorkila.com/pendel/ twin (canonical + meta refresh)."""
+    global SORKILA, BASE, PREFIX
+    legacy = (SORKILA, BASE, PREFIX)
+    pages = {}
+    SORKILA, BASE = True, SORKILA_BASE
+    for l in LANGS:
+        for k in ["home", "privacy", "support", "intent"]:
+            pages[legacy_path(l, k)] = url(page_path(l, k))
+    SORKILA, BASE, PREFIX = legacy
+    for f in OUT.rglob("*.html"):
+        rel = f.relative_to(OUT).as_posix()
+        if rel == "404.html":
+            continue
+        key = rel[: -len("index.html")]
+        target = pages.get(key, SORKILA_BASE + "/")
+        t = f.read_text()
+        t = re.sub(r'<link rel="alternate" hreflang[^>]*>', "", t)
+        t = re.sub(r'<link rel="canonical" href="[^"]*">',
+                   f'<link rel="canonical" href="{target}"><meta http-equiv="refresh" content="0;url={target}">', t)
+        t = re.sub(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{target}">', t)
+        f.write_text(t)
+
+
+def legacy_path(lang, key):
+    if key == "home":
+        return f"{lang}/"
+    return f"{lang}/{T[lang]['intent']['slug'] if key == 'intent' else key}/"
+
+
 def write(rel, text):
     p = OUT / rel
     p.parent.mkdir(parents=True, exist_ok=True)
@@ -425,22 +465,26 @@ def write(rel, text):
 
 def main():
     if OUT.exists():
+        assert OUT.name in ("docs", "pendel"), OUT
         shutil.rmtree(OUT)
     OUT.mkdir()
-    write("index.html", root())
-    write("404.html", not_found())
+    if not SORKILA:
+        write("index.html", root())
+        write("404.html", not_found())
     for l in LANGS:
         write(page_path(l, "home") + "index.html", home(l))
         write(page_path(l, "privacy") + "index.html", privacy(l))
         write(page_path(l, "support") + "index.html", support(l))
         write(page_path(l, "intent") + "index.html", intent(l))
-    write("llms.txt", llms())
-    write("robots.txt", robots())
-    write("sitemap.xml", sitemap(None))
+    if not SORKILA:
+        write("llms.txt", llms())
+        write("robots.txt", "User-agent: *\nAllow: /\n")
+        write(".nojekyll", "")
     write("favicon.svg", FAVICON)
-    write(".nojekyll", "")
     for f in (ROOT / "static").iterdir():
         shutil.copy(f, OUT / f.name)
+    if not SORKILA:
+        redirect_all()
     if DOMAIN:
         write("CNAME", DOMAIN + "\n")
     # copy-rule guard
