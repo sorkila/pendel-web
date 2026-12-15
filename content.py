@@ -3,7 +3,7 @@
 # no exclamation marks, never "nothing leaves your phone".
 
 EMAIL = "pendel@sorkila.com"
-UPDATED = {"en": "13 December 2026", "de": "13. Dezember 2026", "sv": "13 december 2026"}
+UPDATED = {"en": "14 December 2026", "de": "14. Dezember 2026", "sv": "14 december 2026"}
 
 T = {}
 
@@ -39,15 +39,15 @@ T["en"] = {
         "values": [
             ("Calm log", "Made to be opened, read at a glance and closed again. No streaks, no badges, no alarm words. Reminders say “It’s your planned day” without naming your medicine."),
             ("No account", "No sign-up, no email, no password. Open the app and start."),
-            ("No cloud sync", "There is no Pendel server and no cloud sync. Your log is stored in the app on your device and is included in your own iPhone backup, so it comes back on a new iPhone. Apple Health and exports happen only when you choose them."),
+            ("No cloud sync", "There is no Pendel server and no cloud sync. Your log is stored in the app on your device and is included in your own iPhone backup, so it comes back on a new iPhone. Apple Health is used only when you turn it on."),
             ("Fair price", "Logging is free. Plus is €29.99 a year with 7 days free, €4.99 a month, or €59.99 once. We never raise the price you start at."),
-            ("Never locked", "Logging, reminders, injection sites, history, import and export stay free for good. Nothing free today moves into Plus later. If Plus ends, nothing is deleted and nothing is hidden."),
+            ("Never locked", "Logging, reminders, injection sites, history and import stay free for good. Nothing free today moves into Plus later. If Plus ends, nothing is deleted and nothing is hidden."),
         ],
         "price_note": "Prices shown in euro. The App Store shows the price for your country.",
         "free_h": "Free, for good",
-        "free": ["Logging doses, pens and tablets", "Reminders on your planned day", "Injection sites on a body map", "Your full history", "Weight entry", "Import and CSV export"],
+        "free": ["Logging doses, pens and tablets", "Reminders on your planned day", "Injection sites on a body map", "Your full history", "Weight entry", "Import from a CSV file, with a preview"],
         "plus_h": "Plus",
-        "plus": ["Lock Screen and Home Screen widgets", "A summary for your doctor, as a PDF", "Trends: weight beside your logged doses", "Apple Health, protein and water"],
+        "plus": ["Your weight, synced with Apple Health", "Protein and water, logged in the app"],
     },
 
     "privacy": {
@@ -61,8 +61,8 @@ T["en"] = {
             ("No server", "Pendel has no server of its own. We never receive your log."),
             ("No analytics, no ads", "The app contains no analytics, no advertising and no tracking code from anyone else."),
             ("No cloud sync", "Doses, injection sites, weight, side effects and notes are stored in the app on your device. Your log moves with your iPhone backup."),
-            ("Apple Health, if you choose", "Only if you turn it on, and with your permission, Pendel reads and writes your weight and can write protein and water. You can change this any time in the Health app."),
-            ("Exports, when you make them", "A CSV export, the summary for your doctor or a share card leaves the app only when you share or save it, to the place you pick."),
+            ("Apple Health, if you choose", "Only if you turn it on, and with your permission, Pendel reads and writes your weight. It reads and writes nothing else in Health. You can change this any time in the Health app."),
+            ("Import, when you choose it", "When you import a CSV file, Pendel reads it in the app and shows a preview before anything is saved. The file is not sent anywhere."),
             ("Reminders", "Reminders are notifications scheduled on your iPhone. By default they do not name your medicine."),
             ("Purchases through Apple", "Plus is bought through the App Store. Apple handles the payment. We never see your card or your Apple Account details."),
             ("Backups", "Your log is included in your normal iPhone backup, to iCloud or to a computer, as it is for your other apps. That is how it comes back on a new iPhone. This is Apple’s backup, set by you. Pendel has no copy of its own."),
@@ -88,8 +88,8 @@ T["en"] = {
         "faq_h": "Common questions",
         "faq": [
             ("Do I need an account?", "No. There is no sign-up and no login."),
-            ("Where is my log kept?", "In the app on your iPhone. Pendel has no server and no cloud sync, so it does not sync between devices. The log is included in your iPhone backup and comes back on a new iPhone. Use CSV export to keep a copy of your own."),
-            ("What happens if I stop paying for Plus?", "Logging, reminders, injection sites, history, import and export stay free. Nothing is deleted and nothing is hidden."),
+            ("Where is my log kept?", "In the app on your iPhone. Pendel has no server and no cloud sync, so it does not sync between devices. The log is included in your iPhone backup and comes back on a new iPhone."),
+            ("What happens if I stop paying for Plus?", "Logging, reminders, injection sites, history and import stay free. Nothing is deleted and nothing is hidden."),
             ("How do I cancel Plus?", "In the iPhone Settings app, tap your name, then Subscriptions, then Pendel. Cancel at least a day before it renews."),
             ("I bought Plus on another iPhone.", "Open Settings in Pendel and tap Restore under Plus, signed in with the same Apple Account."),
             ("Can I move my log from another app?", "Yes. Pendel imports a CSV file from another app or a spreadsheet, with a preview before anything is saved."),
@@ -109,12 +109,12 @@ T["en"] = {
         "ours": "Pendel",
         "items": [
             ("Works without an account", "An account usually means your log sits on someone’s server, under their terms.", "No account, no server, no cloud sync. Your log moves with your iPhone backup."),
-            ("Keeps your history if you stop paying", "Some apps lock the log or move free features into a subscription later.", "Logging, history, import and export are free for good. Nothing free today moves into Plus later."),
+            ("Keeps your history if you stop paying", "Some apps lock the log or move free features into a subscription later.", "Logging, history and import are free for good. Nothing free today moves into Plus later."),
             ("Fits your rhythm", "A weekly pen, a daily pen and a daily tablet need different reminders.", "Your own day and time, weekly or daily, and the wait after a tablet as your leaflet describes it."),
             ("Tracks injection sites", "Rotating sites is easier when you can see where you went last.", "A body map shows when each site was last used. Facts only, the choice is yours."),
-            ("Makes a summary for your doctor", "A clear page is quicker to read at an appointment than a phone full of notes.", "With Plus, a PDF of your logged doses, weight and side effects for the dates you pick."),
+            ("Brings your old log with you", "Starting again in a new app should not mean losing months of history.", "Import a CSV file from another app or a spreadsheet, with a preview before anything is saved. Free."),
             ("Gives no dose advice", "The amount is your prescriber’s decision. A log should record it, not suggest it.", "No dose calculator and no suggested next amount."),
-            ("Lets you take your data with you", "Your log should not be stuck in one app.", "CSV export, free, at any time."),
+            ("Keeps reminders discreet", "A notification on your Lock Screen can be read by anyone nearby.", "Reminders say “It’s your planned day” without naming your medicine."),
         ],
         "close_h": "Pendel comes to the App Store in January.",
         "close_p": "A calm log for GLP-1 medicines, at a fair price, never locked.",
@@ -154,15 +154,15 @@ T["de"] = {
         "values": [
             ("Ruhiges Protokoll", "Zum Öffnen, Draufschauen und wieder Schließen gemacht. Keine Serien, keine Abzeichen, keine Alarmwörter. Erinnerungen sagen „Heute ist dein geplanter Tag“, ohne dein Medikament zu nennen."),
             ("Kein Konto", "Keine Registrierung, keine E-Mail, kein Passwort. App öffnen und loslegen."),
-            ("Keine Cloud-Synchronisierung", "Es gibt keinen Pendel-Server und keine Cloud-Synchronisierung. Dein Protokoll wird in der App auf deinem Gerät gespeichert und ist in deinem eigenen iPhone-Backup enthalten, so kommt es auf einem neuen iPhone zurück. Apple Health und Exporte gibt es nur, wenn du sie wählst."),
+            ("Keine Cloud-Synchronisierung", "Es gibt keinen Pendel-Server und keine Cloud-Synchronisierung. Dein Protokoll wird in der App auf deinem Gerät gespeichert und ist in deinem eigenen iPhone-Backup enthalten, so kommt es auf einem neuen iPhone zurück. Apple Health wird nur genutzt, wenn du es einschaltest."),
             ("Fairer Preis", "Eintragen ist kostenlos. Plus kostet 29,99 € im Jahr mit 7 Tagen gratis, 4,99 € im Monat oder einmalig 59,99 €. Wir erhöhen nie den Preis, mit dem du startest."),
-            ("Nie gesperrt", "Eintragen, Erinnerungen, Einstichstellen, Verlauf, Import und Export bleiben dauerhaft kostenlos. Was heute kostenlos ist, wandert nicht später in Plus. Endet Plus, wird nichts gelöscht und nichts ausgeblendet."),
+            ("Nie gesperrt", "Eintragen, Erinnerungen, Einstichstellen, Verlauf und Import bleiben dauerhaft kostenlos. Was heute kostenlos ist, wandert später nicht in Plus. Endet Plus, wird nichts gelöscht und nichts ausgeblendet."),
         ],
         "price_note": "Preise in Euro. Der App Store zeigt den Preis für dein Land.",
         "free_h": "Dauerhaft kostenlos",
-        "free": ["Dosen eintragen, für Pen und Tablette", "Erinnerungen an deinem geplanten Tag", "Einstichstellen auf einer Körperkarte", "Dein ganzer Verlauf", "Gewicht eintragen", "Import und CSV-Export"],
+        "free": ["Dosen eintragen, für Pen und Tablette", "Erinnerungen an deinem geplanten Tag", "Einstichstellen auf einer Körperkarte", "Dein ganzer Verlauf", "Gewicht eintragen", "Import aus einer CSV-Datei, mit Vorschau"],
         "plus_h": "Plus",
-        "plus": ["Widgets für Sperr- und Home-Bildschirm", "Eine Übersicht für deinen Arztbesuch, als PDF", "Trends: Gewicht neben deinen eingetragenen Dosen", "Apple Health, Eiweiß und Wasser"],
+        "plus": ["Dein Gewicht, synchronisiert mit Apple Health", "Eiweiß und Wasser, in der App eingetragen"],
     },
 
     "privacy": {
@@ -176,8 +176,8 @@ T["de"] = {
             ("Kein Server", "Pendel hat keinen eigenen Server. Dein Protokoll erreicht uns nie."),
             ("Keine Nutzungsanalyse, keine Werbung", "Die App enthält keine Nutzungsanalyse, keine Werbung und keinen Tracking-Code von Dritten."),
             ("Keine Cloud-Synchronisierung", "Dosen, Einstichstellen, Gewicht, Nebenwirkungen und Notizen werden in der App auf deinem Gerät gespeichert. Dein Protokoll zieht mit deinem iPhone-Backup um."),
-            ("Apple Health, wenn du willst", "Nur wenn du es einschaltest und erlaubst, liest und schreibt Pendel dein Gewicht und kann Eiweiß und Wasser schreiben. Das kannst du jederzeit in der Health-App ändern."),
-            ("Exporte, wenn du sie erstellst", "Ein CSV-Export, die Übersicht für deinen Arztbesuch oder ein Bild zum Teilen verlässt die App nur, wenn du es teilst oder speicherst, an den Ort, den du wählst."),
+            ("Apple Health, wenn du willst", "Nur wenn du es einschaltest und den Zugriff erlaubst, liest und schreibt Pendel dein Gewicht. Andere Daten in Health liest und schreibt Pendel nicht. Das kannst du jederzeit in der Health-App ändern."),
+            ("Import, wenn du willst", "Wenn du eine CSV-Datei importierst, liest Pendel sie in der App und zeigt dir eine Vorschau, bevor etwas gespeichert wird. Die Datei wird nirgendwohin gesendet."),
             ("Erinnerungen", "Erinnerungen sind Mitteilungen, die auf deinem iPhone geplant werden. Standardmäßig nennen sie dein Medikament nicht."),
             ("Käufe über Apple", "Plus kaufst du über den App Store. Apple wickelt die Zahlung ab. Deine Karte und die Daten deines Apple Accounts sehen wir nie."),
             ("Backups", "Dein Protokoll ist in deinem normalen iPhone-Backup enthalten, in iCloud oder auf einem Computer, wie bei deinen anderen Apps. So kommt es auf einem neuen iPhone zurück. Das ist ein Backup von Apple, das du selbst einstellst. Pendel hat keine eigene Kopie."),
@@ -203,8 +203,8 @@ T["de"] = {
         "faq_h": "Häufige Fragen",
         "faq": [
             ("Brauche ich ein Konto?", "Nein. Es gibt keine Registrierung und keine Anmeldung."),
-            ("Wo wird mein Protokoll gespeichert?", "In der App auf deinem iPhone. Pendel hat keinen Server und keine Cloud-Synchronisierung, deshalb gibt es keine Synchronisierung zwischen Geräten. Das Protokoll ist in deinem iPhone-Backup enthalten und kommt auf einem neuen iPhone zurück. Mit dem CSV-Export kannst du selbst eine Kopie behalten."),
-            ("Was passiert, wenn ich Plus nicht mehr bezahle?", "Eintragen, Erinnerungen, Einstichstellen, Verlauf, Import und Export bleiben kostenlos. Nichts wird gelöscht und nichts ausgeblendet."),
+            ("Wo wird mein Protokoll gespeichert?", "In der App auf deinem iPhone. Pendel hat keinen Server und keine Cloud-Synchronisierung, deshalb gibt es keine Synchronisierung zwischen Geräten. Das Protokoll ist in deinem iPhone-Backup enthalten und kommt auf einem neuen iPhone zurück."),
+            ("Was passiert, wenn ich Plus nicht mehr bezahle?", "Eintragen, Erinnerungen, Einstichstellen, Verlauf und Import bleiben kostenlos. Nichts wird gelöscht und nichts ausgeblendet."),
             ("Wie kündige ich Plus?", "Öffne die Einstellungen auf dem iPhone, tippe auf deinen Namen, dann auf Abonnements und auf Pendel. Kündige spätestens einen Tag vor der Verlängerung."),
             ("Ich habe Plus auf einem anderen iPhone gekauft.", "Öffne die Einstellungen in Pendel und tippe unter Plus auf Wiederherstellen, angemeldet mit demselben Apple Account."),
             ("Kann ich mein Protokoll aus einer anderen App übernehmen?", "Ja. Pendel importiert eine CSV-Datei aus einer anderen App oder einer Tabelle und zeigt dir vorher eine Vorschau."),
@@ -224,12 +224,12 @@ T["de"] = {
         "ours": "Pendel",
         "items": [
             ("Funktioniert ohne Konto", "Ein Konto heißt meist, dass dein Protokoll auf einem fremden Server liegt, zu dessen Bedingungen.", "Kein Konto, kein Server, keine Cloud-Synchronisierung. Dein Protokoll zieht mit deinem iPhone-Backup um."),
-            ("Behält deinen Verlauf, auch wenn du nicht mehr zahlst", "Manche Apps sperren das Protokoll oder verschieben kostenlose Funktionen später in ein Abo.", "Eintragen, Verlauf, Import und Export bleiben dauerhaft kostenlos. Was heute kostenlos ist, wandert nicht später in Plus."),
+            ("Behält deinen Verlauf, auch wenn du nicht mehr zahlst", "Manche Apps sperren das Protokoll oder verschieben kostenlose Funktionen später in ein Abo.", "Eintragen, Verlauf und Import bleiben dauerhaft kostenlos. Was heute kostenlos ist, wandert später nicht in Plus."),
             ("Passt zu deinem Rhythmus", "Ein wöchentlicher Pen, ein täglicher Pen und eine tägliche Tablette brauchen unterschiedliche Erinnerungen.", "Dein eigener Tag und deine eigene Uhrzeit, wöchentlich oder täglich, und die Wartezeit nach einer Tablette, wie sie in der Packungsbeilage steht."),
             ("Merkt sich die Einstichstellen", "Die Stelle zu wechseln fällt leichter, wenn du siehst, wo du zuletzt warst.", "Eine Körperkarte zeigt, wann jede Stelle zuletzt dran war. Nur Fakten, die Wahl triffst du."),
-            ("Macht eine Übersicht für deinen Arztbesuch", "Eine klare Seite ist beim Termin schneller gelesen als ein Handy voller Notizen.", "Mit Plus ein PDF deiner eingetragenen Dosen, deines Gewichts und deiner Nebenwirkungen für den Zeitraum, den du wählst."),
+            ("Übernimmt dein altes Protokoll", "Wer in eine neue App wechselt, sollte nicht Monate an Verlauf verlieren.", "Importiere eine CSV-Datei aus einer anderen App oder einer Tabelle, mit Vorschau, bevor etwas gespeichert wird. Kostenlos."),
             ("Gibt keine Dosisratschläge", "Die Menge entscheidet deine Ärztin oder dein Arzt. Ein Protokoll soll sie festhalten, nicht vorschlagen.", "Kein Dosisrechner und keine vorgeschlagene nächste Menge."),
-            ("Lässt dich deine Daten mitnehmen", "Dein Protokoll sollte nicht in einer App festsitzen.", "CSV-Export, kostenlos, jederzeit."),
+            ("Erinnert diskret", "Eine Mitteilung auf dem Sperrbildschirm kann jeder in deiner Nähe lesen.", "Erinnerungen sagen „Heute ist dein geplanter Tag“, ohne dein Medikament zu nennen."),
         ],
         "close_h": "Pendel kommt im Januar in den App Store.",
         "close_p": "Ein ruhiges Protokoll für GLP-1-Medikamente, zu einem fairen Preis, nie gesperrt.",
@@ -269,15 +269,15 @@ T["sv"] = {
         "values": [
             ("Lugn logg", "Gjord för att öppnas, läsas av med en blick och stängas igen. Inga streaks, inga märken, inga larmord. Påminnelserna säger ”I dag är din planerade dag” utan att nämna ditt läkemedel."),
             ("Inget konto", "Ingen registrering, ingen e-post, inget lösenord. Öppna appen och sätt igång."),
-            ("Ingen molnsynk", "Det finns ingen Pendel-server och ingen molnsynk. Din logg sparas i appen på din enhet och ingår i din egen iPhone-säkerhetskopia, så den kommer tillbaka på en ny iPhone. Apple Hälsa och export sker bara när du väljer det."),
+            ("Ingen molnsynk", "Det finns ingen Pendel-server och ingen molnsynk. Din logg sparas i appen på din enhet och ingår i din egen iPhone-säkerhetskopia, så den kommer tillbaka på en ny iPhone. Apple Hälsa används bara om du slår på det."),
             ("Rimligt pris", "Att logga är gratis. Plus kostar 29,99 € per år med 7 dagar gratis, 4,99 € per månad eller 59,99 € en gång. Vi höjer aldrig priset du börjar med."),
-            ("Låses aldrig", "Loggning, påminnelser, injektionsställen, historik, import och export förblir gratis för alltid. Det som är gratis i dag flyttas inte till Plus senare. Om du avslutar Plus raderas ingenting och ingenting döljs."),
+            ("Låses aldrig", "Loggning, påminnelser, injektionsställen, historik och import förblir gratis för alltid. Det som är gratis i dag flyttas inte till Plus senare. Om du avslutar Plus raderas ingenting och ingenting döljs."),
         ],
         "price_note": "Priserna visas i euro. App Store visar priset i ditt land.",
         "free_h": "Gratis, för alltid",
-        "free": ["Logga doser, för penna och tablett", "Påminnelser på din planerade dag", "Injektionsställen på en kroppskarta", "Hela din historik", "Logga vikt", "Import och CSV-export"],
+        "free": ["Logga doser, för penna och tablett", "Påminnelser på din planerade dag", "Injektionsställen på en kroppskarta", "Hela din historik", "Logga vikt", "Import från en CSV-fil, med förhandsvisning"],
         "plus_h": "Plus",
-        "plus": ["Widgets för låsskärmen och hemskärmen", "En sammanfattning till din läkare, som PDF", "Trender: vikten bredvid dina loggade doser", "Apple Hälsa, protein och vatten"],
+        "plus": ["Din vikt, synkad med Apple Hälsa", "Protein och vatten, loggas i appen"],
     },
 
     "privacy": {
@@ -291,8 +291,8 @@ T["sv"] = {
             ("Ingen server", "Pendel har ingen egen server. Din logg når aldrig oss."),
             ("Inga analysverktyg, ingen reklam", "Appen innehåller inga analysverktyg, ingen reklam och ingen spårningskod från tredje part."),
             ("Ingen molnsynk", "Doser, injektionsställen, vikt, biverkningar och anteckningar sparas i appen på din enhet. Din logg följer med i din iPhone-säkerhetskopia."),
-            ("Apple Hälsa, om du vill", "Bara om du slår på det och ger tillstånd läser och skriver Pendel din vikt och kan skriva protein och vatten. Du kan ändra det när som helst i appen Hälsa."),
-            ("Export, när du själv skapar den", "En CSV-export, sammanfattningen till din läkare eller en delningsbild lämnar appen bara när du delar eller sparar den, dit du väljer."),
+            ("Apple Hälsa, om du vill", "Bara om du slår på det och ger tillstånd läser och skriver Pendel din vikt. Pendel läser och skriver inget annat i Hälsa. Du kan ändra det när som helst i appen Hälsa."),
+            ("Import, när du vill", "När du importerar en CSV-fil läser Pendel den i appen och visar en förhandsvisning innan något sparas. Filen skickas ingenstans."),
             ("Påminnelser", "Påminnelserna är notiser som schemaläggs på din iPhone. Som standard nämner de inte ditt läkemedel."),
             ("Köp via Apple", "Plus köps i App Store. Apple sköter betalningen. Vi ser aldrig ditt kort eller uppgifterna för ditt Apple-konto."),
             ("Säkerhetskopior", "Din logg ingår i din vanliga iPhone-säkerhetskopia, till iCloud eller en dator, precis som för dina andra appar. Så kommer den tillbaka på en ny iPhone. Det är Apples säkerhetskopiering, som du själv ställer in. Pendel har ingen egen kopia."),
@@ -318,8 +318,8 @@ T["sv"] = {
         "faq_h": "Vanliga frågor",
         "faq": [
             ("Behöver jag ett konto?", "Nej. Det finns ingen registrering och ingen inloggning."),
-            ("Var sparas min logg?", "I appen på din iPhone. Pendel har ingen server och ingen molnsynk, så loggen synkas inte mellan enheter. Loggen ingår i din iPhone-säkerhetskopia och kommer tillbaka på en ny iPhone. Använd CSV-export om du vill ha en egen kopia."),
-            ("Vad händer om jag slutar betala för Plus?", "Loggning, påminnelser, injektionsställen, historik, import och export förblir gratis. Ingenting raderas och ingenting döljs."),
+            ("Var sparas min logg?", "I appen på din iPhone. Pendel har ingen server och ingen molnsynk, så loggen synkas inte mellan enheter. Loggen ingår i din iPhone-säkerhetskopia och kommer tillbaka på en ny iPhone."),
+            ("Vad händer om jag slutar betala för Plus?", "Loggning, påminnelser, injektionsställen, historik och import förblir gratis. Ingenting raderas och ingenting döljs."),
             ("Hur säger jag upp Plus?", "Öppna Inställningar på din iPhone, tryck på ditt namn, sedan Prenumerationer och Pendel. Säg upp senast en dag innan den förnyas."),
             ("Jag köpte Plus på en annan iPhone.", "Öppna inställningarna i Pendel och tryck på Återställ under Plus, inloggad med samma Apple-konto."),
             ("Kan jag flytta min logg från en annan app?", "Ja. Pendel importerar en CSV-fil från en annan app eller ett kalkylark och visar en förhandsvisning innan något sparas."),
@@ -339,12 +339,12 @@ T["sv"] = {
         "ours": "Pendel",
         "items": [
             ("Fungerar utan konto", "Ett konto betyder oftast att din logg ligger på någon annans server, på deras villkor.", "Inget konto, ingen server, ingen molnsynk. Din logg följer med i din iPhone-säkerhetskopia."),
-            ("Behåller historiken om du slutar betala", "Vissa appar låser loggen eller flyttar gratisfunktioner till en prenumeration i efterhand.", "Loggning, historik, import och export är gratis för alltid. Det som är gratis i dag flyttas inte till Plus senare."),
+            ("Behåller historiken om du slutar betala", "Vissa appar låser loggen eller flyttar gratisfunktioner till en prenumeration i efterhand.", "Loggning, historik och import är gratis för alltid. Det som är gratis i dag flyttas inte till Plus senare."),
             ("Passar din rytm", "En penna varje vecka, en penna varje dag och en tablett varje dag behöver olika påminnelser.", "Din egen dag och tid, varje vecka eller varje dag, och väntetiden efter en tablett som bipacksedeln beskriver den."),
             ("Håller koll på injektionsställen", "Det är lättare att växla ställe när du ser var du tog senast.", "En kroppskarta visar när varje ställe senast användes. Bara fakta, valet är ditt."),
-            ("Gör en sammanfattning till läkaren", "En tydlig sida går fortare att läsa vid ett besök än en telefon full av anteckningar.", "Med Plus en PDF med dina loggade doser, din vikt och dina biverkningar för de datum du väljer."),
+            ("Tar emot din gamla logg", "Att byta till en ny app ska inte behöva betyda att månader av historik försvinner.", "Importera en CSV-fil från en annan app eller ett kalkylark, med förhandsvisning innan något sparas. Gratis."),
             ("Ger inga dosråd", "Mängden bestäms av din förskrivare. En logg ska anteckna den, inte föreslå den.", "Ingen doskalkylator och ingen föreslagen nästa mängd."),
-            ("Låter dig ta med dina data", "Din logg ska inte sitta fast i en app.", "CSV-export, gratis, när du vill."),
+            ("Påminner diskret", "En notis på låsskärmen kan läsas av vem som helst i närheten.", "Påminnelserna säger ”I dag är din planerade dag” utan att nämna ditt läkemedel."),
         ],
         "close_h": "Pendel kommer till App Store i januari.",
         "close_p": "En lugn logg för GLP-1-läkemedel, till ett rimligt pris, som aldrig låses.",
